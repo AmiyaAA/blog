@@ -1,7 +1,7 @@
 :::hero
 ![](https://img.430309.xyz/file/AgACAgUAAyEGAATZTTrbAAMRaV_d-ZN_wsUke7DYxWMLkO4KjoAAAgEPaxtJ2wFXTBtG5E1mqIUBAAMCAAN3AAM4BA.png)
 :::
-目前经测试可以游玩的有：
+众所周知，计算器有个屏幕，计算器还有按键，那么它就可以玩旮旯game，目前经测试可以游玩的有：
 ## [Narcissu（水仙）](https://mzh.moegirl.org.cn/Narcissu)
 :::card
 ![](https://img.430309.xyz/file/AgACAgUAAyEGAATZTTrbAAMMaV_IeedIv2Xc96pzHIR-MBQzyqsAAuwOaxtJ2wFXf2JXgbqogkQBAAMCAAN3AAM4BA.jpg)
