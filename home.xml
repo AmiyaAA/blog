@@ -3,7 +3,7 @@
 <html b:css='false' b:defaultwidgetversion='2' b:js='false' b:layoutsversion='3' class='font-auto' expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
 <head>
     <link as='image' fetchpriority='high' href='https://cdn.430309.xyz/iloli.gif' rel='preload'/>
-    <script data-website-id='e370abef-ca7c-4f67-953a-db65c56fb666' defer='defer' src='https://cloud.umami.is/script.js'/>
+    <script data-website-id='92cb58f9-f219-43e7-9dc8-2154b639af41' defer='defer' src='https://umami.430309.xyz/script.js'/>
     <meta content='width=device-width, initial-scale=1' name='viewport'/>
     <b:if cond='data:blog.metaDescription'>
       <meta expr:content='data:blog.metaDescription' name='description'/>
@@ -3000,7 +3000,8 @@
 
         /* 13. Umami 公开浏览量里程表 */
         function initUmamiStats() {
-            const SHARE_TOKEN = '9NtZpstIwopuZYEo';
+            const UMAMI_API = 'https://umami.430309.xyz/api';
+            const SHARE_ID = 'PgWXORQb1iY9RIBI';
             const START_TIME = 1546300800000;
             const container = document.getElementById('umami-odometer');
             if (!container) return;
@@ -3014,9 +3015,9 @@
                     container.appendChild(span);
                 }
             }
-            fetch('https://cloud.umami.is/analytics/eu/api/share/' + SHARE_TOKEN)
+            fetch(UMAMI_API + '/share/' + SHARE_ID)
                 .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-                .then(shareData => fetch('https://cloud.umami.is/analytics/eu/api/websites/' + shareData.websiteId + '/stats?startAt=' + START_TIME + '&endAt=' + Date.now(), {
+                .then(shareData => fetch(UMAMI_API + '/websites/' + shareData.websiteId + '/stats?startAt=' + START_TIME + '&endAt=' + Date.now(), {
                     headers: { 'x-umami-share-token': shareData.token, 'x-umami-share-context': 'share' }
                 }))
                 .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
